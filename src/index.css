@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Inter, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg,
+      #ff9a9e,
+      #fad0c4,
+      #a18cd1,
+      #84fab0);
+  background-size: 300% 300%;
+  animation: gradient 12s ease infinite;
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.app {
+  min-height: 100vh;
+  background: transparent !important;
+}
+
+.header {
+  background: transparent !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.title {
+  color: white !important;
+  font-weight: 800 !important;
+  text-shadow: 2px 2px 15px rgba(0, 0, 0, 0.2);
+}
+
+.content {
+  max-width: 750px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.input-card {
+  border-radius: 25px !important;
+  border: none !important;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  margin-bottom: 25px;
+}
+
+.todo-form {
+  width: 100%;
+}
+
+.todo-form .ant-btn {
+  background: #7c3aed !important;
+  border: none !important;
+  font-weight: 600;
+}
+
+.todo-card {
+  margin-bottom: 15px;
+  border-radius: 20px !important;
+  border: none !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  transition: 0.3s;
+}
+
+.todo-card:hover {
+  transform: translateY(-5px);
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.todo-text {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+.ant-btn-dangerous {
+  border-radius: 999px !important;
+}
